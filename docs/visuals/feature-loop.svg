@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
+  <title id="title">Everleaf engagement loop</title>
+  <desc id="desc">Four-stage product loop: discover, act, reflect, and continue.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fbf6"/><stop offset="1" stop-color="#e6f5ed"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0l10 5-10 5Z" fill="#2c9b68"/></marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#123b2e" flood-opacity=".13"/></filter>
+    <style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.move{stroke-dasharray:10 11;animation:flow 10s linear infinite}@keyframes flow{to{stroke-dashoffset:-210}}</style>
+  </defs>
+  <rect width="1600" height="430" rx="30" fill="url(#bg)"/>
+  <text x="72" y="70" fill="#123c2e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" font-weight="800">The Everleaf Engagement Loop</text>
+  <text x="72" y="106" fill="#527565" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Turn environmental intent into a small, visible, repeatable action.</text>
+  <path d="M326 252h97M711 252h97M1096 252h97" fill="none" stroke="#2c9b68" stroke-width="4" marker-end="url(#arrow)" class="move"/>
+  <path d="M1343 324c-70 90-1001 90-1083 0" fill="none" stroke="#2c9b68" stroke-opacity=".34" stroke-width="3" marker-end="url(#arrow)" class="move"/>
+
+  <g filter="url(#shadow)">
+    <rect x="72" y="157" width="254" height="190" rx="28" fill="#fff" stroke="#70d699" stroke-width="2"/>
+    <circle cx="126" cy="208" r="28" fill="#dcf6e5"/><path d="M113 220c-11-15-4-34 13-40 15 10 18 27 8 40-7 5-14 5-21 0Z" fill="#35aa6f"/>
+    <text x="172" y="210" fill="#183e30" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">DISCOVER</text>
+    <text x="104" y="266" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Find one practical</text><text x="104" y="294" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">daily eco challenge.</text>
+
+    <rect x="457" y="157" width="254" height="190" rx="28" fill="#fff" stroke="#70d699" stroke-width="2"/>
+    <circle cx="511" cy="208" r="28" fill="#dcf6e5"/><path d="M498 213l10 10 20-27" fill="none" stroke="#35aa6f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="557" y="210" fill="#183e30" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">ACT</text>
+    <text x="489" y="266" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Complete the action</text><text x="489" y="294" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">and add a photo.</text>
+
+    <rect x="842" y="157" width="254" height="190" rx="28" fill="#fff" stroke="#70d699" stroke-width="2"/>
+    <circle cx="896" cy="208" r="28" fill="#dcf6e5"/><path d="M883 215l9-9 8 7 14-18" fill="none" stroke="#35aa6f" stroke-width="6" stroke-linecap="round"/><circle cx="883" cy="225" r="3" fill="#35aa6f"/><circle cx="915" cy="225" r="3" fill="#35aa6f"/>
+    <text x="942" y="210" fill="#183e30" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">REFLECT</text>
+    <text x="874" y="266" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">See progress, points,</text><text x="874" y="294" fill="#587367" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">badges, and context.</text>
+
+    <rect x="1227" y="157" width="301" height="190" rx="28" fill="#174d3a" stroke="#70d699" stroke-width="2"/>
+    <circle cx="1281" cy="208" r="28" fill="#2b6c50"/><path d="M1268 208h26m-9-10 10 10-10 10" fill="none" stroke="#a9efbe" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1327" y="210" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">CONTINUE</text>
+    <text x="1259" y="266" fill="#d5f3df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Build a streak and move</text><text x="1259" y="294" fill="#d5f3df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">to the next action.</text>
+  </g>
+</svg>

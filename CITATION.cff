@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you reference this portfolio project, cite the Team GreenVision project."
+title: "Everleaf Sustainability App"
+type: software
+version: 1.0.0
+date-released: 2025-09-10
+authors:
+  - family-names: Yousef
+    given-names: Omar
+  - family-names: Al Hussein
+    given-names: Hasan
+  - family-names: Khouli
+    given-names: Yazan
+repository-code: "https://github.com/Hasan-Al-Hussein/everleaf-sustainability-app"
+abstract: "A cross-platform sustainability engagement prototype combining daily eco challenges, gamified progress, curated environmental content, donation pathways, and a server-backed AI companion."
