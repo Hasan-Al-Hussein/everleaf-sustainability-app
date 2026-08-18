@@ -66,6 +66,12 @@ Everleaf connects awareness with action. Users receive practical challenges, sub
   <img src="docs/visuals/feature-loop.svg" alt="Everleaf engagement loop from discover to act to reflect and continue" width="100%" />
 </p>
 
+## Eco Friend AI assistant
+
+Eco Friend is a context-aware sustainability assistant built into the app. The React Native client sends a bounded user message and a limited conversation history to an Express REST API. The service validates the request, applies a sustainability-focused system prompt, calls the OpenAI API, and returns a compact response contract to the client.
+
+The integration was designed around a clear security boundary: the OpenAI API key and model configuration remain server-side, request origins can be restricted, JSON payloads are capped at 16 KB, and the client provides useful offline fallbacks when the service is unavailable. This demonstrates practical AI product integration rather than exposing a model key directly from a mobile or browser bundle.
+
 ## Technical architecture
 
 <p align="center">
